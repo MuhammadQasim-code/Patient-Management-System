@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | Patient Management System</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-blue-50 flex items-center justify-center min-h-screen font-sans">
+
+  <!-- Appointment Form Container -->
+  <div class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center text-blue-700 mb-6">Book an Appointment</h2>
+
+    <div class="space-y-5">
+
+      <!-- Name Field -->
+      <div>
+        <label class="block text-gray-700 font-medium mb-1" for="name">Your Name</label>
+        <input 
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          type="text" 
+          id="name"
+          placeholder="Enter your name" 
+          required
+        >
+      </div>
+
+      <!-- Doctor Selection -->
+      <div>
+        <label for="doctor" class="block text-gray-700 font-medium mb-1">Select Doctor</label>
+        <select 
+          id="doctor"
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          required
+        >
+          <option value="">Select</option>
+          <option value="Ali">Ali</option>
+          <option value=""></option>
+          <option value=""></option>
+          <option value=""></option>
+        </select>
+      </div>
+
+      <!-- Date & Time -->
+      <div>
+        <label for="datetime" class="block text-gray-700 font-medium mb-1">Select Date & Time</label>
+        <input 
+          type="datetime-local" 
+          id="datetime"
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          required
+        >
+      </div>
+
+      <!-- Reason / Comment Box -->
+      <div>
+        <label for="reason" class="block text-gray-700 font-medium mb-1">Reason for Appointment</label>
+        <textarea 
+          id="reason"
+          placeholder="Enter the reason"
+          class="w-full border border-gray-300 rounded-lg px-4 py-2 h-28 resize-none focus:outline-none focus:ring-2 focus:ring-blue-500"
+          required
+        ></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button 
+        onclick="submitNow()"
+        type="submit"
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition"
+      >
+        Book Now
+      </button>
+
+    </div>
+  </div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
